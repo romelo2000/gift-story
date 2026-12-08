@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eee9df">
+  <title>Подарочный сертификат — Сохраним то, что хочется помнить</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="certificate-page">
+  <div class="certificate-toolbar">
+    <a href="index.html">← К условиям</a>
+    <button type="button" onclick="window.print()">Распечатать / сохранить PDF ↗</button>
+  </div>
+  <main class="certificate" aria-label="Подарочный сертификат">
+    <div class="certificate-inner">
+      <div class="certificate-top">
+        <span>НА ПАМЯТЬ <span class="cert-spark">✳</span></span>
+        <span>ПОДАРОЧНЫЙ СЕРТИФИКАТ</span>
+      </div>
+      <div class="certificate-picture">
+        <img src="landscape.svg" alt="Тёплый пейзаж в солнечном свете" width="720" height="880">
+      </div>
+      <div class="certificate-copy">
+        <span class="certificate-label">Для тебя, с теплом</span>
+        <h1>Сохраним то,<br>что хочется<br><em>помнить.</em></h1>
+        <p>Фотосессия или видео — выбор за тобой.</p>
+      </div>
+      <div class="certificate-bottom">
+        <div class="certificate-instruction">
+          <span class="certificate-label">Санкт-Петербург · Действует 1 год</span>
+          <p>Дата вручения: <span class="date-line" aria-label="Место для даты вручения"></span></p>
+          <p>Условия подарка — по QR-коду.</p>
+          <span class="certificate-url">romelo2000.github.io/gift-story</span>
+        </div>
+        <img class="certificate-qr" src="qr.svg" alt="QR-код страницы с условиями подарка" width="94" height="94">
+      </div>
+    </div>
+  </main>
+</body>
+</html>

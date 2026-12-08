@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="880" viewBox="0 0 720 880" role="img" aria-label="Тёплый пейзаж">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#b7b6a3"/>
+      <stop offset=".53" stop-color="#ddc8a8"/>
+      <stop offset="1" stop-color="#eccca5"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#fff4cd" stop-opacity=".9"/>
+      <stop offset=".34" stop-color="#ffe0a8" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#efbe93" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="land" x2="0" y2="1">
+      <stop stop-color="#9b9079"/>
+      <stop offset="1" stop-color="#514d3d"/>
+    </linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="17"/></filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".48" numOctaves="3" seed="8" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".16"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="720" height="880" fill="url(#sky)"/>
+  <circle cx="397" cy="331" r="300" fill="url(#glow)"/>
+  <circle cx="397" cy="332" r="68" fill="#f6ddaa" opacity=".8" filter="url(#soft)"/>
+  <path d="M0 545 Q150 486 298 532 T720 480 V880 H0Z" fill="#ad9c7e" opacity=".64"/>
+  <path d="M0 625 Q172 545 310 602 T720 535 V880 H0Z" fill="#948977" opacity=".9"/>
+  <path d="M0 706 Q128 625 279 695 T720 625 V880 H0Z" fill="url(#land)"/>
+  <path d="M-20 792 Q164 720 295 769 T740 708 V900 H-20Z" fill="#3c4337"/>
+  <path d="M128 880 Q215 753 313 728 Q364 716 420 738 Q300 734 241 880Z" fill="#c4a37d" opacity=".34"/>
+  <g fill="#303d31" opacity=".87">
+    <path d="M41 880 Q37 693 21 595 Q27 583 29 604 Q61 748 60 880Z"/>
+    <path d="M53 786 Q80 682 100 653 Q105 649 100 660 Q73 745 67 809Z"/>
+    <path d="M36 742 Q13 675 -9 651 Q-12 648 -7 660 Q13 714 41 784Z"/>
+    <path d="M657 880 Q666 688 685 610 Q691 605 687 623 Q669 748 677 880Z"/>
+    <path d="M670 775 Q628 686 605 668 Q601 666 607 679 Q644 754 662 824Z"/>
+  </g>
+  <g fill="#344538" opacity=".53" filter="url(#soft)">
+    <ellipse cx="37" cy="651" rx="43" ry="66"/>
+    <ellipse cx="695" cy="686" rx="50" ry="87"/>
+  </g>
+  <rect width="720" height="880" filter="url(#grain)" opacity=".56"/>
+</svg>
